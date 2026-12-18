@@ -2,9 +2,9 @@
   "source": "ICI",
   "url": "https://www.ici.org/research/stats/mmf",
   "unit": "billions of USD",
-  "date": "2026-12-09",
-  "value": 8090.79,
-  "prevDate": "2026-12-02",
-  "prevValue": 8075.61,
-  "delta": 15.18
+  "date": "2026-12-16",
+  "value": 8067.57,
+  "prevDate": "2026-12-09",
+  "prevValue": 8090.79,
+  "delta": -23.22
 }
